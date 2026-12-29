@@ -20,6 +20,8 @@ Stick with same roles from sprint 2 or continue to rotate?
 # Meetings
 ## Weekly Meeting
 
+### Weekly Meeting Notes Location
+
 ## Drop-in hour options
 
 # Communication

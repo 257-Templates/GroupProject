@@ -1,7 +1,3 @@
-# Title
-
-# Sustainable Development Goal(s)
-
 # Features
 
 ## Feature 1: 
@@ -22,8 +18,5 @@
 * User story:
 * Acceptance Criteria:
 
-# Datasets Metadata
-
 # Mock up
 
-# Data story
